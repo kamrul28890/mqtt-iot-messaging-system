@@ -1,0 +1,1102 @@
+[
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 15,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:10.352593"
+    },
+    "received_at": "2026-03-29T02:51:10.352593"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 51.2,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:10.352593"
+    },
+    "received_at": "2026-03-29T02:51:10.352593"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 17.87,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:10.352593"
+    },
+    "received_at": "2026-03-29T02:51:10.352593"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:10.352593"
+    },
+    "received_at": "2026-03-29T02:51:10.352593"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 29.56,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:10.352593"
+    },
+    "received_at": "2026-03-29T02:51:10.352593"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:10.352593"
+    },
+    "received_at": "2026-03-29T02:51:10.352593"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 20.11,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:10.455409"
+    },
+    "received_at": "2026-03-29T02:51:10.455409"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 61.17,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:10.455409"
+    },
+    "received_at": "2026-03-29T02:51:10.455409"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 18.39,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:10.455409"
+    },
+    "received_at": "2026-03-29T02:51:10.455409"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:10.455409"
+    },
+    "received_at": "2026-03-29T02:51:10.455409"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 73.17,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:10.455409"
+    },
+    "received_at": "2026-03-29T02:51:10.455409"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 1,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:10.455409"
+    },
+    "received_at": "2026-03-29T02:51:10.455409"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 17.87,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:10.565297"
+    },
+    "received_at": "2026-03-29T02:51:10.565297"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 47.46,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:10.565297"
+    },
+    "received_at": "2026-03-29T02:51:10.565297"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 18.31,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:10.565297"
+    },
+    "received_at": "2026-03-29T02:51:10.565297"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 1,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:10.565297"
+    },
+    "received_at": "2026-03-29T02:51:10.565297"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 59.13,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:10.565297"
+    },
+    "received_at": "2026-03-29T02:51:10.565297"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 1,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:10.565297"
+    },
+    "received_at": "2026-03-29T02:51:10.565297"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 20.11,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:10.674126"
+    },
+    "received_at": "2026-03-29T02:51:10.674126"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 68.23,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:10.674126"
+    },
+    "received_at": "2026-03-29T02:51:10.674126"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 19.54,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:10.674126"
+    },
+    "received_at": "2026-03-29T02:51:10.674126"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:10.674126"
+    },
+    "received_at": "2026-03-29T02:51:10.674126"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 89.13,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:10.674126"
+    },
+    "received_at": "2026-03-29T02:51:10.674126"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:10.674126"
+    },
+    "received_at": "2026-03-29T02:51:10.674126"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 17.79,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:10.782985"
+    },
+    "received_at": "2026-03-29T02:51:10.782985"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 40.72,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:10.782985"
+    },
+    "received_at": "2026-03-29T02:51:10.782985"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 20.22,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:10.782985"
+    },
+    "received_at": "2026-03-29T02:51:10.782985"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:10.782985"
+    },
+    "received_at": "2026-03-29T02:51:10.782985"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 74.19,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:10.782985"
+    },
+    "received_at": "2026-03-29T02:51:10.782985"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 1,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:10.782985"
+    },
+    "received_at": "2026-03-29T02:51:10.782985"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 24.96,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:10.893619"
+    },
+    "received_at": "2026-03-29T02:51:10.893619"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 30.4,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:10.893619"
+    },
+    "received_at": "2026-03-29T02:51:10.893619"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 21.55,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:10.893619"
+    },
+    "received_at": "2026-03-29T02:51:10.893619"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:10.893619"
+    },
+    "received_at": "2026-03-29T02:51:10.893619"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 34.2,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:10.893619"
+    },
+    "received_at": "2026-03-29T02:51:10.893619"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 1,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:10.893619"
+    },
+    "received_at": "2026-03-29T02:51:10.893619"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 21.74,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.002049"
+    },
+    "received_at": "2026-03-29T02:51:11.002049"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 41.93,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.002049"
+    },
+    "received_at": "2026-03-29T02:51:11.002049"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 16.85,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.002049"
+    },
+    "received_at": "2026-03-29T02:51:11.002049"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 1,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.002049"
+    },
+    "received_at": "2026-03-29T02:51:11.002049"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 40.49,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.002049"
+    },
+    "received_at": "2026-03-29T02:51:11.002049"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.002049"
+    },
+    "received_at": "2026-03-29T02:51:11.002049"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 21.85,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.111875"
+    },
+    "received_at": "2026-03-29T02:51:11.111875"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 30,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.111875"
+    },
+    "received_at": "2026-03-29T02:51:11.111875"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 18.66,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.111875"
+    },
+    "received_at": "2026-03-29T02:51:11.111875"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 1,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.111875"
+    },
+    "received_at": "2026-03-29T02:51:11.111875"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 50.61,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.111875"
+    },
+    "received_at": "2026-03-29T02:51:11.111875"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 1,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.111875"
+    },
+    "received_at": "2026-03-29T02:51:11.111875"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 15,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.223100"
+    },
+    "received_at": "2026-03-29T02:51:11.223100"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 35.62,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.223100"
+    },
+    "received_at": "2026-03-29T02:51:11.223100"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 16.87,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.223100"
+    },
+    "received_at": "2026-03-29T02:51:11.223100"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.223100"
+    },
+    "received_at": "2026-03-29T02:51:11.223100"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 45.12,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.223100"
+    },
+    "received_at": "2026-03-29T02:51:11.223100"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.223100"
+    },
+    "received_at": "2026-03-29T02:51:11.223100"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 23.4,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.330774"
+    },
+    "received_at": "2026-03-29T02:51:11.330774"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 58.73,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.330774"
+    },
+    "received_at": "2026-03-29T02:51:11.330774"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 24.42,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.330774"
+    },
+    "received_at": "2026-03-29T02:51:11.330774"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 1,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.330774"
+    },
+    "received_at": "2026-03-29T02:51:11.330774"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 73.31,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.330774"
+    },
+    "received_at": "2026-03-29T02:51:11.330774"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.330774"
+    },
+    "received_at": "2026-03-29T02:51:11.330774"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 19.28,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.439683"
+    },
+    "received_at": "2026-03-29T02:51:11.439683"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 40.2,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.439683"
+    },
+    "received_at": "2026-03-29T02:51:11.439683"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 15,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.439683"
+    },
+    "received_at": "2026-03-29T02:51:11.439683"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 1,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.439683"
+    },
+    "received_at": "2026-03-29T02:51:11.439683"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 73.0,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.439683"
+    },
+    "received_at": "2026-03-29T02:51:11.439683"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.439683"
+    },
+    "received_at": "2026-03-29T02:51:11.439683"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 21.99,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.549864"
+    },
+    "received_at": "2026-03-29T02:51:11.549864"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 59.89,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.549864"
+    },
+    "received_at": "2026-03-29T02:51:11.549864"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 17.58,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.549864"
+    },
+    "received_at": "2026-03-29T02:51:11.549864"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.549864"
+    },
+    "received_at": "2026-03-29T02:51:11.549864"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 33.7,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.549864"
+    },
+    "received_at": "2026-03-29T02:51:11.549864"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.549864"
+    },
+    "received_at": "2026-03-29T02:51:11.549864"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 15.31,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.661538"
+    },
+    "received_at": "2026-03-29T02:51:11.661538"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 41.04,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.661538"
+    },
+    "received_at": "2026-03-29T02:51:11.661538"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 20.33,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.661538"
+    },
+    "received_at": "2026-03-29T02:51:11.661538"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 1,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.661538"
+    },
+    "received_at": "2026-03-29T02:51:11.661538"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 48.13,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.661538"
+    },
+    "received_at": "2026-03-29T02:51:11.661538"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.661538"
+    },
+    "received_at": "2026-03-29T02:51:11.661538"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 17.66,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.771970"
+    },
+    "received_at": "2026-03-29T02:51:11.771970"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 58.26,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.771970"
+    },
+    "received_at": "2026-03-29T02:51:11.771970"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 21.81,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.771970"
+    },
+    "received_at": "2026-03-29T02:51:11.771970"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 1,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.771970"
+    },
+    "received_at": "2026-03-29T02:51:11.771970"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 48.07,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.771970"
+    },
+    "received_at": "2026-03-29T02:51:11.771970"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.771970"
+    },
+    "received_at": "2026-03-29T02:51:11.771970"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 17.32,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.879952"
+    },
+    "received_at": "2026-03-29T02:51:11.879952"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 38.63,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.879952"
+    },
+    "received_at": "2026-03-29T02:51:11.879952"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 20.78,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.879952"
+    },
+    "received_at": "2026-03-29T02:51:11.879952"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.879952"
+    },
+    "received_at": "2026-03-29T02:51:11.879952"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 59.4,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.879952"
+    },
+    "received_at": "2026-03-29T02:51:11.879952"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 1,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.879952"
+    },
+    "received_at": "2026-03-29T02:51:11.879952"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 17.46,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.988404"
+    },
+    "received_at": "2026-03-29T02:51:11.988404"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 57.19,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.988404"
+    },
+    "received_at": "2026-03-29T02:51:11.988404"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 15,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:11.988404"
+    },
+    "received_at": "2026-03-29T02:51:11.988404"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.988404"
+    },
+    "received_at": "2026-03-29T02:51:11.988404"
+  },
+  {
+    "topic": "home/kitchen/light",
+    "data": {
+      "sensor_name": "Kitchen_Light",
+      "sensor_type": "light",
+      "value": 12.65,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:11.988404"
+    },
+    "received_at": "2026-03-29T02:51:11.988404"
+  },
+  {
+    "topic": "home/garage/motion",
+    "data": {
+      "sensor_name": "Garage_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:11.988404"
+    },
+    "received_at": "2026-03-29T02:51:11.988404"
+  },
+  {
+    "topic": "home/living_room/temperature",
+    "data": {
+      "sensor_name": "LivingRoom_Temp",
+      "sensor_type": "temperature",
+      "value": 24.83,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:12.097375"
+    },
+    "received_at": "2026-03-29T02:51:12.097375"
+  },
+  {
+    "topic": "home/living_room/humidity",
+    "data": {
+      "sensor_name": "LivingRoom_Humidity",
+      "sensor_type": "humidity",
+      "value": 42.84,
+      "unit": "%",
+      "timestamp": "2026-03-29T02:51:12.097375"
+    },
+    "received_at": "2026-03-29T02:51:12.097375"
+  },
+  {
+    "topic": "home/bedroom/temperature",
+    "data": {
+      "sensor_name": "Bedroom_Temp",
+      "sensor_type": "temperature",
+      "value": 18.77,
+      "unit": "deg C",
+      "timestamp": "2026-03-29T02:51:12.097375"
+    },
+    "received_at": "2026-03-29T02:51:12.097375"
+  },
+  {
+    "topic": "home/bedroom/motion",
+    "data": {
+      "sensor_name": "Bedroom_Motion",
+      "sensor_type": "motion",
+      "value": 0,
+      "unit": "boolean",
+      "timestamp": "2026-03-29T02:51:12.097375"
+    },
+    "received_at": "2026-03-29T02:51:12.097375"
+  }
+]

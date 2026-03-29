@@ -1,0 +1,273 @@
+{
+  "system_stats": {
+    "total_messages": 120,
+    "unique_topics": 6,
+    "total_messages_received": 120
+  },
+  "sensor_data_samples": [],
+  "messages_by_topic": {
+    "home/living_room/temperature": {
+      "topic": "home/living_room/temperature",
+      "message_count": 20,
+      "samples": [
+        {
+          "value": 15,
+          "timestamp": "2026-03-29T02:51:10.352593"
+        },
+        {
+          "value": 20.11,
+          "timestamp": "2026-03-29T02:51:10.455409"
+        },
+        {
+          "value": 17.87,
+          "timestamp": "2026-03-29T02:51:10.565297"
+        },
+        {
+          "value": 20.11,
+          "timestamp": "2026-03-29T02:51:10.674126"
+        },
+        {
+          "value": 17.79,
+          "timestamp": "2026-03-29T02:51:10.782985"
+        }
+      ],
+      "statistics": {
+        "min": 15.0,
+        "max": 24.96,
+        "mean": 19.710499999999996,
+        "std": 2.958982046244958
+      }
+    },
+    "home/living_room/humidity": {
+      "topic": "home/living_room/humidity",
+      "message_count": 20,
+      "samples": [
+        {
+          "value": 51.2,
+          "timestamp": "2026-03-29T02:51:10.352593"
+        },
+        {
+          "value": 61.17,
+          "timestamp": "2026-03-29T02:51:10.455409"
+        },
+        {
+          "value": 47.46,
+          "timestamp": "2026-03-29T02:51:10.565297"
+        },
+        {
+          "value": 68.23,
+          "timestamp": "2026-03-29T02:51:10.674126"
+        },
+        {
+          "value": 40.72,
+          "timestamp": "2026-03-29T02:51:10.782985"
+        }
+      ],
+      "statistics": {
+        "min": 30.0,
+        "max": 68.23,
+        "mean": 45.69,
+        "std": 11.005735777311758
+      }
+    },
+    "home/bedroom/temperature": {
+      "topic": "home/bedroom/temperature",
+      "message_count": 20,
+      "samples": [
+        {
+          "value": 17.87,
+          "timestamp": "2026-03-29T02:51:10.352593"
+        },
+        {
+          "value": 18.39,
+          "timestamp": "2026-03-29T02:51:10.455409"
+        },
+        {
+          "value": 18.31,
+          "timestamp": "2026-03-29T02:51:10.565297"
+        },
+        {
+          "value": 19.54,
+          "timestamp": "2026-03-29T02:51:10.674126"
+        },
+        {
+          "value": 20.22,
+          "timestamp": "2026-03-29T02:51:10.782985"
+        }
+      ],
+      "statistics": {
+        "min": 15.0,
+        "max": 25.19,
+        "mean": 18.985,
+        "std": 2.759953803961219
+      }
+    },
+    "home/bedroom/motion": {
+      "topic": "home/bedroom/motion",
+      "message_count": 20,
+      "samples": [
+        {
+          "value": 0,
+          "timestamp": "2026-03-29T02:51:10.352593"
+        },
+        {
+          "value": 0,
+          "timestamp": "2026-03-29T02:51:10.455409"
+        },
+        {
+          "value": 1,
+          "timestamp": "2026-03-29T02:51:10.565297"
+        },
+        {
+          "value": 0,
+          "timestamp": "2026-03-29T02:51:10.674126"
+        },
+        {
+          "value": 0,
+          "timestamp": "2026-03-29T02:51:10.782985"
+        }
+      ],
+      "statistics": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.4,
+        "std": 0.48989794855663565
+      }
+    },
+    "home/kitchen/light": {
+      "topic": "home/kitchen/light",
+      "message_count": 20,
+      "samples": [
+        {
+          "value": 29.56,
+          "timestamp": "2026-03-29T02:51:10.352593"
+        },
+        {
+          "value": 73.17,
+          "timestamp": "2026-03-29T02:51:10.455409"
+        },
+        {
+          "value": 59.13,
+          "timestamp": "2026-03-29T02:51:10.565297"
+        },
+        {
+          "value": 89.13,
+          "timestamp": "2026-03-29T02:51:10.674126"
+        },
+        {
+          "value": 74.19,
+          "timestamp": "2026-03-29T02:51:10.782985"
+        }
+      ],
+      "statistics": {
+        "min": 12.65,
+        "max": 89.13,
+        "mean": 54.346000000000004,
+        "std": 19.32154584912915
+      }
+    },
+    "home/garage/motion": {
+      "topic": "home/garage/motion",
+      "message_count": 20,
+      "samples": [
+        {
+          "value": 0,
+          "timestamp": "2026-03-29T02:51:10.352593"
+        },
+        {
+          "value": 1,
+          "timestamp": "2026-03-29T02:51:10.455409"
+        },
+        {
+          "value": 1,
+          "timestamp": "2026-03-29T02:51:10.565297"
+        },
+        {
+          "value": 0,
+          "timestamp": "2026-03-29T02:51:10.674126"
+        },
+        {
+          "value": 1,
+          "timestamp": "2026-03-29T02:51:10.782985"
+        }
+      ],
+      "statistics": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.35,
+        "std": 0.47696960070847283
+      }
+    }
+  },
+  "data_statistics": {},
+  "performance_report": {
+    "report_time": "2026-03-29T02:51:12.534715",
+    "total_messages": 120,
+    "unique_topics": 6,
+    "elapsed_time_seconds": 2.07,
+    "throughput_messages_per_second": 57.91,
+    "average_message_size_bytes": 150,
+    "topics": [
+      {
+        "name": "home/living_room/temperature",
+        "message_count": 20,
+        "statistics": {
+          "min": 15.0,
+          "max": 24.96,
+          "mean": 19.710499999999996,
+          "std": 2.958982046244958
+        }
+      },
+      {
+        "name": "home/living_room/humidity",
+        "message_count": 20,
+        "statistics": {
+          "min": 30.0,
+          "max": 68.23,
+          "mean": 45.69,
+          "std": 11.005735777311758
+        }
+      },
+      {
+        "name": "home/bedroom/temperature",
+        "message_count": 20,
+        "statistics": {
+          "min": 15.0,
+          "max": 25.19,
+          "mean": 18.985,
+          "std": 2.759953803961219
+        }
+      },
+      {
+        "name": "home/bedroom/motion",
+        "message_count": 20,
+        "statistics": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.4,
+          "std": 0.48989794855663565
+        }
+      },
+      {
+        "name": "home/kitchen/light",
+        "message_count": 20,
+        "statistics": {
+          "min": 12.65,
+          "max": 89.13,
+          "mean": 54.346000000000004,
+          "std": 19.32154584912915
+        }
+      },
+      {
+        "name": "home/garage/motion",
+        "message_count": 20,
+        "statistics": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.35,
+          "std": 0.47696960070847283
+        }
+      }
+    ]
+  }
+}
